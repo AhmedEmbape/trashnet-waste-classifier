@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Downloaded data (the extracted images are committed)
+data/dataset-resized.zip
+data/pretrained/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
